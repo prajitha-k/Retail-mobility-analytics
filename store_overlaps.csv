@@ -1,0 +1,16 @@
+StoreA,StoreB,DistanceM,Overlap,OverlapAreaM2,ShareOfEachCirclePct
+S1,S2,612,True,214441,27.3
+S1,S3,3877,False,0,0.0
+S1,S4,4347,False,0,0.0
+S1,S5,3588,False,0,0.0
+S1,S6,3054,False,0,0.0
+S2,S3,4187,False,0,0.0
+S2,S4,4095,False,0,0.0
+S2,S5,4023,False,0,0.0
+S2,S6,2807,False,0,0.0
+S3,S4,3799,False,0,0.0
+S3,S5,6170,False,0,0.0
+S3,S6,6929,False,0,0.0
+S4,S5,7877,False,0,0.0
+S4,S6,6525,False,0,0.0
+S5,S6,3892,False,0,0.0
