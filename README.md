@@ -11,6 +11,18 @@
 ## Tools
 Python (pandas, NumPy), SQL (MySQL) and Power BI. The project brief lists Snowflake, Apache Sedona/PySpark, dbt, Kepler.gl, React and Airflow as example tools, and equivalent tools were used.
 
+## Projet Overview
+GeoPulse is a geospatial data analytics project designed to help retail businesses identify suitable locations for opening new stores by analysing people's movement patterns and foot traffic.
+The project uses simulated GPS data to understand how people move between residential areas, workplaces and retail stores. By analysing this location data, businesses can identify high-footfall areas, understand customer movement and avoid overlapping customer traffic between existing and proposed stores.
+
+## Main Objective
+Analyse people's movement using GPS data.
+Identify high-footfall areas around retail stores.
+Create 500-metre catchment areas around stores.
+Perform spatial joins to connect GPS points with store locations.
+Identify overlapping areas between stores.
+Calculate hourly foot traffic.
+Support better retail location decisions.
 
 ## Weeks 1-2: Simulated mobility data and spatial join
 
