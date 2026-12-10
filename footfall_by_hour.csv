@@ -1,0 +1,97 @@
+StoreID,StoreName,HourOfDay,HourLabel,AvgUniqueDevices
+S1,Store A - Central Station Road,6,06:00,40
+S1,Store A - Central Station Road,7,07:00,890
+S1,Store A - Central Station Road,8,08:00,4534
+S1,Store A - Central Station Road,9,09:00,5548
+S1,Store A - Central Station Road,10,10:00,1564
+S1,Store A - Central Station Road,11,11:00,94
+S1,Store A - Central Station Road,12,12:00,1
+S1,Store A - Central Station Road,13,13:00,0
+S1,Store A - Central Station Road,14,14:00,2
+S1,Store A - Central Station Road,15,15:00,64
+S1,Store A - Central Station Road,16,16:00,687
+S1,Store A - Central Station Road,17,17:00,2862
+S1,Store A - Central Station Road,18,18:00,4777
+S1,Store A - Central Station Road,19,19:00,3251
+S1,Store A - Central Station Road,20,20:00,917
+S1,Store A - Central Station Road,21,21:00,87
+S2,Store B - 5th Street,6,06:00,19
+S2,Store B - 5th Street,7,07:00,357
+S2,Store B - 5th Street,8,08:00,1537
+S2,Store B - 5th Street,9,09:00,1579
+S2,Store B - 5th Street,10,10:00,360
+S2,Store B - 5th Street,11,11:00,19
+S2,Store B - 5th Street,12,12:00,0
+S2,Store B - 5th Street,13,13:00,0
+S2,Store B - 5th Street,14,14:00,2
+S2,Store B - 5th Street,15,15:00,38
+S2,Store B - 5th Street,16,16:00,320
+S2,Store B - 5th Street,17,17:00,1089
+S2,Store B - 5th Street,18,18:00,1442
+S2,Store B - 5th Street,19,19:00,783
+S2,Store B - 5th Street,20,20:00,199
+S2,Store B - 5th Street,21,21:00,13
+S3,Mall Street,6,06:00,60
+S3,Mall Street,7,07:00,922
+S3,Mall Street,8,08:00,3184
+S3,Mall Street,9,09:00,2547
+S3,Mall Street,10,10:00,1028
+S3,Mall Street,11,11:00,751
+S3,Mall Street,12,12:00,740
+S3,Mall Street,13,13:00,740
+S3,Mall Street,14,14:00,741
+S3,Mall Street,15,15:00,759
+S3,Mall Street,16,16:00,984
+S3,Mall Street,17,17:00,1908
+S3,Mall Street,18,18:00,2748
+S3,Mall Street,19,19:00,2197
+S3,Mall Street,20,20:00,1145
+S3,Mall Street,21,21:00,46
+S4,Tech Park,6,06:00,19
+S4,Tech Park,7,07:00,331
+S4,Tech Park,8,08:00,2285
+S4,Tech Park,9,09:00,4732
+S4,Tech Park,10,10:00,5687
+S4,Tech Park,11,11:00,5767
+S4,Tech Park,12,12:00,5768
+S4,Tech Park,13,13:00,5768
+S4,Tech Park,14,14:00,5768
+S4,Tech Park,15,15:00,5764
+S4,Tech Park,16,16:00,5674
+S4,Tech Park,17,17:00,5020
+S4,Tech Park,18,18:00,3333
+S4,Tech Park,19,19:00,1599
+S4,Tech Park,20,20:00,890
+S4,Tech Park,21,21:00,9
+S5,University Road,6,06:00,14
+S5,University Road,7,07:00,163
+S5,University Road,8,08:00,767
+S5,University Road,9,09:00,767
+S5,University Road,10,10:00,767
+S5,University Road,11,11:00,767
+S5,University Road,12,12:00,767
+S5,University Road,13,13:00,767
+S5,University Road,14,14:00,767
+S5,University Road,15,15:00,767
+S5,University Road,16,16:00,767
+S5,University Road,17,17:00,767
+S5,University Road,18,18:00,767
+S5,University Road,19,19:00,767
+S5,University Road,20,20:00,767
+S5,University Road,21,21:00,1
+S6,Lakeside,6,06:00,14
+S6,Lakeside,7,07:00,165
+S6,Lakeside,8,08:00,725
+S6,Lakeside,9,09:00,725
+S6,Lakeside,10,10:00,725
+S6,Lakeside,11,11:00,725
+S6,Lakeside,12,12:00,725
+S6,Lakeside,13,13:00,725
+S6,Lakeside,14,14:00,725
+S6,Lakeside,15,15:00,725
+S6,Lakeside,16,16:00,725
+S6,Lakeside,17,17:00,725
+S6,Lakeside,18,18:00,725
+S6,Lakeside,19,19:00,725
+S6,Lakeside,20,20:00,725
+S6,Lakeside,21,21:00,1

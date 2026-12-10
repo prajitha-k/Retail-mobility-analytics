@@ -1,0 +1,7 @@
+StoreID,StoreName,Latitude,Longitude,Status,CatchmentRadiusM
+S1,Store A - Central Station Road,12.9716,77.5946,existing,500
+S2,Store B - 5th Street,12.9771,77.5946,proposed,500
+S3,Mall Street,12.956,77.6266,existing,500
+S4,Tech Park,12.99,77.63,existing,500
+S5,University Road,12.95,77.57,existing,500
+S6,Lakeside,12.985,77.57,existing,500
