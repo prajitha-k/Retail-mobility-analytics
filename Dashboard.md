@@ -47,3 +47,6 @@ Format `Overlap A to B %` and `Overlap B to A %` as Decimal number with 1 decima
 | Store A Peak Hour | 09:00 |
 | Devices in Hour, 2026-11-02 at 09:00 | S1 5,519, S2 1,565, S3 2,548, S4 4,733, S5 767, S6 725 |
 | Devices in Hour, 2026-11-02 at 12:00 | S1 1, S2 0, S3 740, S4 5,768, S5 767, S6 725 |
+
+## Dashboard Process
+GeoPulse Power BI dashboard Animated footfall map with a play axis, KPI cards, footfall by hour and store overlap (S1 to S2 30.0%)
